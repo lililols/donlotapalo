@@ -1,4 +1,4 @@
-<img width="1098" height="1433" alt="file_000000008a888207b035ce1b2ffb5042 2" src="https://github.com/user-attachments/assets/cc94ebd5-f65c-4e71-855a-d25c2d951426" /># donlotapalo
+# donlotapalo
 
 Dibikin oleh jomblo yang kebanyakan waktu, kebanyakan ide, dan kebanyakan ngobrol sama AI. Biar lo bisa nyimpen video dengan lebih gampang—karena satu tombol download kadang memang terlalu banyak diminta dari hidup.
 
@@ -14,12 +14,12 @@ Biar video yang lo cari bisa mendarat rapi di HP, tanpa harus ngurus file video 
 - **Setelan:** pilih simpan ke galeri atau folder lain. Sesi X juga bisa disambungkan dari dalam app.
 - **Omelan karakter:** bonus komentar random buat menghakimi pilihan download lo.
 
-<img width="1080" height="2242" alt="Screenshot_20261129_035646" src="https://github.com/user-attachments/assets/e5293fe4-cf14-4101-8aea-ea84c2958579" />
+<img width="216" height="448" alt="Screenshot_20261129_035646" src="https://github.com/user-attachments/assets/e5293fe4-cf14-4101-8aea-ea84c2958579" />
 
 
-<img width="1080" height="2242" alt="Screenshot_20261129_035819" src="https://github.com/user-attachments/assets/f4a532af-ce4e-44a9-8348-71f84bf77272" />
+<img width="216" height="448" alt="Screenshot_20261129_035819" src="https://github.com/user-attachments/assets/f4a532af-ce4e-44a9-8348-71f84bf77272" />
 
-<img width="1080" height="2242" alt="Screenshot_20261129_040240" src="https://github.com/user-attachments/assets/15d619bd-c7f2-4a0c-bb48-1e383715aec0" />
+<img width="216" height="448" alt="Screenshot_20261129_040240" src="https://github.com/user-attachments/assets/15d619bd-c7f2-4a0c-bb48-1e383715aec0" />
 ## Cara pakainya
 
 1. Buka **Donlot dulu** atau **Donlot apa hayooo**.
