@@ -1,6 +1,6 @@
 # donlotapalo
 
-Dibikin oleh jomblo yang kebanyakan waktu, kebanyakan ide, dan kebanyakan ngobrol sama AI. Biar lo bisa nyimpen video dengan lebih gampang—karena satu tombol download kadang memang terlalu banyak diminta dari hidup.
+Biar lo bisa "nyimpen" video dengan lebih gampang — karena apa yang ada di internet sewaktu waktu bisa kena takedown
 
 ## Tujuan mulia
 
