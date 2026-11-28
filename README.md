@@ -20,6 +20,7 @@ Biar video yang lo cari bisa mendarat rapi di HP, tanpa harus ngurus file video 
 <img width="216" height="448" alt="Screenshot_20261129_035819" src="https://github.com/user-attachments/assets/f4a532af-ce4e-44a9-8348-71f84bf77272" />
 
 <img width="216" height="448" alt="Screenshot_20261129_040240" src="https://github.com/user-attachments/assets/15d619bd-c7f2-4a0c-bb48-1e383715aec0" />
+
 ## Cara pakainya
 
 1. Buka **Donlot dulu** atau **Donlot apa hayooo**.
